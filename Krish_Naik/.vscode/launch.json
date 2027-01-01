@@ -6,8 +6,7 @@
             "type": "python",
             "request": "launch",
             "program": "${file}",
-            "console": "integratedTerminal",
-            "python": "/opt/anaconda3/bin/python"
+            "console": "integratedTerminal"
         }
     ]
 }

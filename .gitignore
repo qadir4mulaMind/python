@@ -3,3 +3,5 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 anaconda_projects/db/
+.idea/
+**/.vscode/settings.json
